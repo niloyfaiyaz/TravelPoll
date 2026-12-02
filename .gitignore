@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.DS_Store
+
+# Kept locally, not part of the repository
+postman/
+docs/
